@@ -1,0 +1,293 @@
+{
+  "note": "The loops of the landing page, written by ./prism capture in the Prism repository (capture/lib/reel.ts): size, pixels, hash, length and the commit of the app they show. Do not edit by hand.",
+  "files": {
+    "clip-source/de-light-960.mp4": {
+      "width": 960,
+      "height": 600,
+      "bytes": 77616,
+      "sha256": "a2009c2f89fea8b534d1a6f72bb24872c9a51ad5406f4101afea0c74f30ae0bd",
+      "commit": "2c7d6d3aa10c",
+      "frames": 203,
+      "fps": 30,
+      "crf": 22
+    },
+    "clip-source/de-light-960.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 21218,
+      "sha256": "cb42b4b797c96ba3196053172c83a087fe6564424d9b4d556a7e141e5e41593e",
+      "commit": "2c7d6d3aa10c",
+      "quality": 86
+    },
+    "clip-source/de-light.mp4": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 175272,
+      "sha256": "19bc5920cb2febffca94178ec4966acf628c8bcde898b9ecd1578d6480dbbd9a",
+      "commit": "2c7d6d3aa10c",
+      "frames": 203,
+      "fps": 30,
+      "crf": 22
+    },
+    "clip-source/de-light.webp": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 52010,
+      "sha256": "aec8944362af2eff55eeffe565fefe2a67b0a09788b2e4e6c7e7abae00fb792d",
+      "commit": "2c7d6d3aa10c",
+      "quality": 86
+    },
+    "clip-source/en-light-960.mp4": {
+      "width": 960,
+      "height": 600,
+      "bytes": 74761,
+      "sha256": "ef9c643dbd525e11cc8647fdb53c63ce9ea296e97fcaa891de2880b2e068332a",
+      "commit": "2c7d6d3aa10c",
+      "frames": 203,
+      "fps": 30,
+      "crf": 22
+    },
+    "clip-source/en-light-960.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 20666,
+      "sha256": "04e8ca477965b9918076f53f2486f45a61b469fa43fba80519fb6c255b6be5b8",
+      "commit": "2c7d6d3aa10c",
+      "quality": 86
+    },
+    "clip-source/en-light.mp4": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 165832,
+      "sha256": "9886441e9c70804a3987acde4a30f899d77c8e91fc86803fcd6e0d7843adac4a",
+      "commit": "2c7d6d3aa10c",
+      "frames": 203,
+      "fps": 30,
+      "crf": 22
+    },
+    "clip-source/en-light.webp": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 50906,
+      "sha256": "cbac82e0fa80251300b9c833b7a4d79dd4433cd300365ed8a3978eee4ce2e7fb",
+      "commit": "2c7d6d3aa10c",
+      "quality": 86
+    },
+    "live-together/de-light-960.mp4": {
+      "width": 960,
+      "height": 600,
+      "bytes": 78525,
+      "sha256": "369ca7b0147485aa114328d708ff02113d73d3dd7d9c4d7498aa60eb0a6773fb",
+      "commit": "2c7d6d3aa10c",
+      "frames": 190,
+      "fps": 30,
+      "crf": 22
+    },
+    "live-together/de-light-960.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 22110,
+      "sha256": "36b5ca7c4c42a533aa610d7bcb93d58419fce87646387cbbd65a5e25b490131f",
+      "commit": "2c7d6d3aa10c",
+      "quality": 86
+    },
+    "live-together/de-light.mp4": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 181420,
+      "sha256": "5567994e4cca91d6f045f18f65bd3ccdcf43120bba6a8c0f94452b4f97a25776",
+      "commit": "2c7d6d3aa10c",
+      "frames": 190,
+      "fps": 30,
+      "crf": 22
+    },
+    "live-together/de-light.webp": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 54742,
+      "sha256": "284a828c8cdb1255352ff4761de3d41f9c57928a376ed0e5800c52d7d32cfb7e",
+      "commit": "2c7d6d3aa10c",
+      "quality": 86
+    },
+    "live-together/en-light-960.mp4": {
+      "width": 960,
+      "height": 600,
+      "bytes": 78530,
+      "sha256": "00bb7e9a5ce3551de1ef6aff9e0d020e6d7b0e7ba8f5d99fe873aede4659b5a1",
+      "commit": "2c7d6d3aa10c",
+      "frames": 190,
+      "fps": 30,
+      "crf": 22
+    },
+    "live-together/en-light-960.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 21570,
+      "sha256": "b70458ad430bec8156ed5058852f889ba9f7155253dc8c34f4fed98b76a81c38",
+      "commit": "2c7d6d3aa10c",
+      "quality": 86
+    },
+    "live-together/en-light.mp4": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 183089,
+      "sha256": "1f909d30cd530ed957d9600b87f9805e7300332c4dc5e9580b34cd18ae3654e0",
+      "commit": "2c7d6d3aa10c",
+      "frames": 190,
+      "fps": 30,
+      "crf": 22
+    },
+    "live-together/en-light.webp": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 53746,
+      "sha256": "8137826b9efb819d59ef34c5f16c348efd7d6791fcd3c680b198d89a26d3b979",
+      "commit": "2c7d6d3aa10c",
+      "quality": 86
+    },
+    "notebook-pen/de-light-960.mp4": {
+      "width": 960,
+      "height": 600,
+      "bytes": 68489,
+      "sha256": "9b936c138873700ae710f36dd89e3b9cdb58a7ef598d3805432c428c3ec62b11",
+      "commit": "2c7d6d3aa10c",
+      "frames": 167,
+      "fps": 30,
+      "crf": 22
+    },
+    "notebook-pen/de-light-960.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 38604,
+      "sha256": "31bd1cac9922d2b1ed17b89ada6c3e1eff8c47e012c3295b12369358794310f1",
+      "commit": "2c7d6d3aa10c",
+      "quality": 74
+    },
+    "notebook-pen/de-light.mp4": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 150764,
+      "sha256": "5ce7cc4f16c1f45a84bd4d24854295c25263975927c0b9a6514796cbc5a1d4ee",
+      "commit": "2c7d6d3aa10c",
+      "frames": 167,
+      "fps": 30,
+      "crf": 22
+    },
+    "notebook-pen/de-light.webp": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 68634,
+      "sha256": "5b64dd9c45dc72510c295cc23c73572f29c64b959e80fc8b069d6ae93cb6f9df",
+      "commit": "2c7d6d3aa10c",
+      "quality": 38
+    },
+    "notebook-pen/en-light-960.mp4": {
+      "width": 960,
+      "height": 600,
+      "bytes": 70823,
+      "sha256": "d337c37117b56b94b0c416133eff81cd3d5b359159b17483716dd1db6761ec5c",
+      "commit": "d393ff8cb99f",
+      "frames": 167,
+      "fps": 30,
+      "crf": 22
+    },
+    "notebook-pen/en-light-960.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 39656,
+      "sha256": "7ddf04f7b25d2dfc76c9930a06c78af2be81103d2d490854a94761b7ff27c130",
+      "commit": "d393ff8cb99f",
+      "quality": 74
+    },
+    "notebook-pen/en-light.mp4": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 154186,
+      "sha256": "95f5364422a8866be8f89e7232cabbee73c0e3ef39092641f36cdba3109c21df",
+      "commit": "d393ff8cb99f",
+      "frames": 167,
+      "fps": 30,
+      "crf": 22
+    },
+    "notebook-pen/en-light.webp": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 71330,
+      "sha256": "80e64a69d3f2963197600d03d4c9c6c39491e1165e5e3cbf6405caa627ad3894",
+      "commit": "d393ff8cb99f",
+      "quality": 38
+    },
+    "offline-sync/de-light-960.mp4": {
+      "width": 960,
+      "height": 600,
+      "bytes": 139015,
+      "sha256": "8247dbba2d76add832bb77ef3335b8b5a5408f42618b40c3c6b2f15e4b1372f6",
+      "commit": "2c7d6d3aa10c",
+      "frames": 197,
+      "fps": 30,
+      "crf": 22
+    },
+    "offline-sync/de-light-960.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 35738,
+      "sha256": "e8eab24257f444ed0dc45e97b70604b0f43f6f655d205e9716e0483497f1b640",
+      "commit": "2c7d6d3aa10c",
+      "quality": 86
+    },
+    "offline-sync/de-light.mp4": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 292271,
+      "sha256": "1776404c9c39d9c117805cba74905e6ca398a1b6dee1e1208cb19c4c0df844da",
+      "commit": "2c7d6d3aa10c",
+      "frames": 197,
+      "fps": 30,
+      "crf": 24
+    },
+    "offline-sync/de-light.webp": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 64426,
+      "sha256": "cf0ae7cda9ea8f6ddb684c5080b1f447efddd50da75a9f87a85cbfff8a532404",
+      "commit": "2c7d6d3aa10c",
+      "quality": 74
+    },
+    "offline-sync/en-light-960.mp4": {
+      "width": 960,
+      "height": 600,
+      "bytes": 132696,
+      "sha256": "6117e28b21674c8414cb67c6467b88ff8ed058eb57473256ffa628580e87db51",
+      "commit": "d393ff8cb99f",
+      "frames": 197,
+      "fps": 30,
+      "crf": 22
+    },
+    "offline-sync/en-light-960.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 33922,
+      "sha256": "5f7fb5accb3f73066c336f3fffe0aef2ada774b6ed9b7fc82dc3d4f4245cf4c2",
+      "commit": "d393ff8cb99f",
+      "quality": 86
+    },
+    "offline-sync/en-light.mp4": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 281136,
+      "sha256": "29ec320e10c1bd75cd16f8d42a661bbc072c97f06738f120c470cc5abf8df5c5",
+      "commit": "d393ff8cb99f",
+      "frames": 197,
+      "fps": 30,
+      "crf": 24
+    },
+    "offline-sync/en-light.webp": {
+      "width": 1920,
+      "height": 1200,
+      "bytes": 69958,
+      "sha256": "d377e1aa954ca68ad2a46e81df105de46a9a5a06660538ab88cfddc260ab7b3a",
+      "commit": "d393ff8cb99f",
+      "quality": 80
+    }
+  }
+}
